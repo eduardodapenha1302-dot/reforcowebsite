@@ -1,0 +1,5 @@
+body{font-family:Arial;margin:0;padding:0;}
+header{background:#212121;color:#fff;padding:20px;text-align:center;}
+nav a{color:white;margin:0 10px;text-decoration:none;}
+.hero{padding:40px;text-align:center;background:#eeeeee;}
+.button{display:inline-block;padding:12px;background:#2196f3;color:white;text-decoration:none;border-radius:6px;}
